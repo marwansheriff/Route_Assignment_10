@@ -1,0 +1,14 @@
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\bin\Debug\net10.0\Assignment_10.exe
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\bin\Debug\net10.0\Assignment_10.deps.json
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\bin\Debug\net10.0\Assignment_10.runtimeconfig.json
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\bin\Debug\net10.0\Assignment_10.dll
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\bin\Debug\net10.0\Assignment_10.pdb
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\Assignment_10.GeneratedMSBuildEditorConfig.editorconfig
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\Assignment_10.AssemblyInfoInputs.cache
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\Assignment_10.AssemblyInfo.cs
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\Assignment_10.csproj.CoreCompileInputs.cache
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\Assignment_10.dll
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\refint\Assignment_10.dll
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\Assignment_10.pdb
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\Assignment_10.genruntimeconfig.cache
+D:\marwan folder\ASP.Net\projects\Route\Assignment_10\Assignment_10\obj\Debug\net10.0\ref\Assignment_10.dll
